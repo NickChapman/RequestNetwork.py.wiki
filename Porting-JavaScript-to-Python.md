@@ -39,4 +39,15 @@ Python uses [snake case](https://en.wikipedia.org/wiki/Snake_case) while all of 
 
 ## Optional arguments
 
-Optional arguments in the JavaScript methods should be carried over to Python as [key word arguments](https://docs.python.org/3/glossary.html#term-argument). 
+Optional arguments in the JavaScript methods should be carried over to Python as default `None` [key word arguments](https://docs.python.org/3/glossary.html#term-argument). Example
+
+```
+Original JavaScript
+-------------------
+public static init(web3Provider ?: any, networkId ?: number)
+
+New Python
+-------------------
+@staticmethod
+def init(web3Provider: Any=None, networkId: int=None)
+```
