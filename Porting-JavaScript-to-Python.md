@@ -1,6 +1,18 @@
 # Porting JavaScript to Python
 
-JavaScript and Python aren't exactly the same, but they're also not that different. To start we are attempting to mirror the existing JavaScript codebase as closely as we can. This is done so that users can switch between the two seamlessly.
+JavaScript and Python aren't exactly the same, but they're also not that different so transitioning ideas between the two isn't that difficult. 
+
+## Project structure
+
+To start we are attempting to mirror the existing JavaScript codebase as closely as we can. This is done so that users can switch between the two seamlessly.
+
+## Python Version
+
+This is a **Python 3.6** project. Pull requests containing Python 2 code will be rejected. Please make sure you are using the correct version of Python.
+
+## Types
+
+Python is a [dynamically-typed and strongly-typed language](https://wiki.python.org/moin/Why%20is%20Python%20a%20dynamic%20language%20and%20also%20a%20strongly%20typed%20language). This is great for a number of reasons, but it can also make navigating large codebases confusing as it is frequently unclear what the types of arguments and variables are. To help with this Python 3.5 intdroduced [type hinting](https://docs.python.org/3/library/typing.html). To the best of our ability this project aims to provide type hints wherever possible. 
 
 ## Python vs JavaScript Method Names
 
@@ -14,9 +26,11 @@ public getSomething() {
     // Do something here
 }
 
+==============================================================
 
 Python
 ----------
+
 def get_something():
     # Do something here
 ```
