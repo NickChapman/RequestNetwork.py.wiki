@@ -37,6 +37,20 @@ def get_something():
 
 Python uses [snake case](https://en.wikipedia.org/wiki/Snake_case) while all of the existing Request code is in [camel case](https://en.wikipedia.org/wiki/Camel_case). For now we are going to keep the camel case names to speed the process of porting over code. At a later date and time we will refactor all of the method names to become PEP-8 compliant. 
 
+## Argument Names
+
+In the original JavaScript a lot of the argument names are prefixed with an `_` (underscore). The Python arguments drop the `_` (underscore). Example:
+
+```
+Original JavaScript
+-------------------
+public someMethod(_argument)
+
+New Python
+-------------------
+def someMethod(argument)
+```
+
 ## Optional arguments
 
 Optional arguments in the JavaScript methods should be carried over to Python as default `None` [key word arguments](https://docs.python.org/3/glossary.html#term-argument). Example
