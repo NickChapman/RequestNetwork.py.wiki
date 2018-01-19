@@ -6,6 +6,10 @@ JavaScript and Python aren't exactly the same, but they're also not that differe
 
 To start we are attempting to mirror the existing JavaScript codebase as closely as we can. This is done so that users can switch between the two seamlessly.
 
+## Filenames 
+
+All file names with a `-` (hyphen or dash, call it what you will) should be converted to use an `_` (underscore), as Python does not allow module names with `-` (hyphen/dash) in them.
+
 ## Python Version
 
 This is a **Python 3.6** project. Pull requests containing Python 2 code will be rejected. Please make sure you are using the correct version of Python.
